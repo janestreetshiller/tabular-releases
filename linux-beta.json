@@ -1,0 +1,4 @@
+{
+  "manifest": "{\"channel\": \"tabular-linux-beta-v1\", \"packages\": {\"aarch64\": {\"sha256\": \"202187addbffc326841ad32e68c194af0b2334d525d5452de6b00c539bc6c4b8\", \"size\": 6900595}, \"x86_64\": {\"sha256\": \"4d150cac5af18aa37e030369b7d1b5bd2a9ec2ab14639e2a927658e00c2f2323\", \"size\": 7489143}}, \"version\": \"0.3.0-beta.1\"}",
+  "signature": "yEkHn90/2hCSpNWr+JqlkGAQNkiKA0a8aCWXctEE1or8uVNHY/VsCCpDGriTSM44mWVioBs2LBAE0B7MJBS6CA=="
+}

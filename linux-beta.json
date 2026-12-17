@@ -1,4 +1,4 @@
 {
-  "manifest": "{\"channel\": \"tabular-linux-beta-v1\", \"packages\": {\"aarch64\": {\"sha256\": \"202187addbffc326841ad32e68c194af0b2334d525d5452de6b00c539bc6c4b8\", \"size\": 6900595}, \"x86_64\": {\"sha256\": \"4d150cac5af18aa37e030369b7d1b5bd2a9ec2ab14639e2a927658e00c2f2323\", \"size\": 7489143}}, \"version\": \"0.3.0-beta.1\"}",
-  "signature": "yEkHn90/2hCSpNWr+JqlkGAQNkiKA0a8aCWXctEE1or8uVNHY/VsCCpDGriTSM44mWVioBs2LBAE0B7MJBS6CA=="
+  "manifest": "{\"channel\": \"tabular-linux-beta-v1\", \"packages\": {\"aarch64\": {\"sha256\": \"57508cf01eae611aa5ab3a6056d8be36382a29e0b09a14a35bd4a830faaba47e\", \"size\": 6900779}, \"x86_64\": {\"sha256\": \"103946b52a3ae3abdce074c16450a642e4d4c199622cf0dc60743d3f68f3d72d\", \"size\": 7488013}}, \"version\": \"0.3.0-beta.2\"}",
+  "signature": "6IA7FvarlnjOQRUIp4LOQindaMBh+m22MsaCxTaSpW9+cDMA4qDMhKe/FG4AWEmMGiR9c18X2qkHzTQ0knFbAg=="
 }

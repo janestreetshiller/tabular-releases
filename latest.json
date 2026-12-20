@@ -1,43 +1,43 @@
 {
   "product": "Tabular",
-  "version": "0.3.0-beta.3",
-  "tag": "v0.3.0-beta.3",
-  "release_url": "https://github.com/janestreetshiller/tabular-releases/releases/tag/v0.3.0-beta.3",
+  "version": "0.3.0-beta.5",
+  "tag": "v0.3.0-beta.5",
+  "release_url": "https://github.com/janestreetshiller/tabular-releases/releases/tag/v0.3.0-beta.5",
   "linux_update_feed": "https://raw.githubusercontent.com/janestreetshiller/tabular-releases/main/linux-beta.json",
   "assets": {
     "Tabular-macos-arm64.dmg": {
-      "versioned": "Tabular-0.3.0-beta.3-arm64.dmg",
-      "sha256": "0d53b7f0e6d32599b987582541990f5aa57419d6d94b50919608457e1a802ad4",
-      "size": 33292288,
-      "url": "https://github.com/janestreetshiller/tabular-releases/releases/download/v0.3.0-beta.3/Tabular-0.3.0-beta.3-arm64.dmg",
+      "versioned": "Tabular-0.3.0-beta.5-arm64.dmg",
+      "sha256": "ee7d4c33499827e3fdf0acadb630edfd0e0eb87633b2945844c8e3854c624244",
+      "size": 16408698,
+      "url": "https://github.com/janestreetshiller/tabular-releases/releases/download/v0.3.0-beta.5/Tabular-0.3.0-beta.5-arm64.dmg",
       "latest_url": "https://github.com/janestreetshiller/tabular-releases/releases/latest/download/Tabular-macos-arm64.dmg"
     },
     "Tabular-macos-arm64.tar.gz": {
-      "versioned": "ttby-0.3.0-beta.3-darwin-arm64.tar.gz",
-      "sha256": "4ec2b8cf27fb053b35df6eec2f0ea73f6512d972272fd631c4c437349cf1dcea",
-      "size": 19157110,
-      "url": "https://github.com/janestreetshiller/tabular-releases/releases/download/v0.3.0-beta.3/ttby-0.3.0-beta.3-darwin-arm64.tar.gz",
+      "versioned": "ttby-0.3.0-beta.5-darwin-arm64.tar.gz",
+      "sha256": "973feccf0d770ebd0a0baa24fe5b301c46f1d202f1de65751b9d1c33a820bb56",
+      "size": 14537431,
+      "url": "https://github.com/janestreetshiller/tabular-releases/releases/download/v0.3.0-beta.5/ttby-0.3.0-beta.5-darwin-arm64.tar.gz",
       "latest_url": "https://github.com/janestreetshiller/tabular-releases/releases/latest/download/Tabular-macos-arm64.tar.gz"
     },
     "Tabular-windows-x86_64.zip": {
-      "versioned": "ttby-0.3.0-beta.3-windows-x86_64.zip",
-      "sha256": "e7a3aba29afee59b0c0772fdcf929f3ec67a60cc047d392863ec9ec2d0d3d128",
-      "size": 13400303,
-      "url": "https://github.com/janestreetshiller/tabular-releases/releases/download/v0.3.0-beta.3/ttby-0.3.0-beta.3-windows-x86_64.zip",
+      "versioned": "ttby-0.3.0-beta.5-windows-x86_64.zip",
+      "sha256": "ab98819e9c83fdba7f0781189f6d49853f85de6936437da20d20a07254cfb96a",
+      "size": 8808092,
+      "url": "https://github.com/janestreetshiller/tabular-releases/releases/download/v0.3.0-beta.5/ttby-0.3.0-beta.5-windows-x86_64.zip",
       "latest_url": "https://github.com/janestreetshiller/tabular-releases/releases/latest/download/Tabular-windows-x86_64.zip"
     },
     "Tabular-linux-x86_64.tar.gz": {
-      "versioned": "ttby-0.3.0-beta.3-linux-x86_64.tar.gz",
-      "sha256": "4157c3cd2d03a4bf73cdc5b0151b82d486cacde76089e4d9b0d3b7666b5ae520",
-      "size": 7543772,
-      "url": "https://github.com/janestreetshiller/tabular-releases/releases/download/v0.3.0-beta.3/ttby-0.3.0-beta.3-linux-x86_64.tar.gz",
+      "versioned": "ttby-0.3.0-beta.5-linux-x86_64.tar.gz",
+      "sha256": "67501e8385d158ee2f6413faa379a4d8b41d93f3f98ef9777c763a29e188ac94",
+      "size": 6217164,
+      "url": "https://github.com/janestreetshiller/tabular-releases/releases/download/v0.3.0-beta.5/ttby-0.3.0-beta.5-linux-x86_64.tar.gz",
       "latest_url": "https://github.com/janestreetshiller/tabular-releases/releases/latest/download/Tabular-linux-x86_64.tar.gz"
     },
     "Tabular-linux-aarch64.tar.gz": {
-      "versioned": "ttby-0.3.0-beta.3-linux-aarch64.tar.gz",
-      "sha256": "3326fb11ab26d4a8ef574c8406c2b8a401ee3c6fd27e3c38b9d00ce1ac68a5fd",
-      "size": 6940291,
-      "url": "https://github.com/janestreetshiller/tabular-releases/releases/download/v0.3.0-beta.3/ttby-0.3.0-beta.3-linux-aarch64.tar.gz",
+      "versioned": "ttby-0.3.0-beta.5-linux-aarch64.tar.gz",
+      "sha256": "0d768f39df10cebf2aa8845e6a7abfba513bc66279ab22646a6c634f5a5941df",
+      "size": 5854250,
+      "url": "https://github.com/janestreetshiller/tabular-releases/releases/download/v0.3.0-beta.5/ttby-0.3.0-beta.5-linux-aarch64.tar.gz",
       "latest_url": "https://github.com/janestreetshiller/tabular-releases/releases/latest/download/Tabular-linux-aarch64.tar.gz"
     }
   }
